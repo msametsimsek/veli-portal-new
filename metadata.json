@@ -1,0 +1,6 @@
+{
+  "name": "EduPortal",
+  "description": "Dershane, etüt merkezi, kolej ve her seviye eğitim kurumu için akıllı öğrenci, veli takip ve deneme analiz platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
